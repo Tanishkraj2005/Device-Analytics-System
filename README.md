@@ -4,7 +4,7 @@
 ![Data Analysis](https://img.shields.io/badge/Data_Analysis-005571?style=for-the-badge)
 ![Data Visualization](https://img.shields.io/badge/Data_Visualization-20B2AA?style=for-the-badge)
 
-**[🔗 View Live Interactive Dashboard](https://app.powerbi.com/groups/me/reports/6af49388-2db6-4791-90b1-aa10f3f10dad/70c9f066060770908195?experience=power-bi)** | **[📊 Download Dataset](https://www.kaggle.com/datasets/paperxd/all-computer-prices)**
+**[🔗 View Live Interactive Dashboard](https://app.powerbi.com/groups/me/reports/6af49388-2db6-4791-90b1-aa10f3f10dad/5de4f38d9a68a7b45cef?experience=power-bi)** | **[📊 Download Dataset](https://www.kaggle.com/datasets/paperxd/all-computer-prices)**
 
 ---
 
@@ -69,5 +69,3 @@ The dashboard features an intuitive, app-like landing page that navigates to 5 d
 3. **GPU Market Dominance:** NVIDIA holds a significant majority (~54.7%) of the GPU market share across the analyzed devices.
 4. **Premium Positioning:** Apple consistently ranks highest in average CPU boost and default RAM capacity, placing it firmly in the premium hardware tier.
 
----
-*If you have any questions about the data modeling, DAX measures, or design choices used in this project, feel free to reach out!*
